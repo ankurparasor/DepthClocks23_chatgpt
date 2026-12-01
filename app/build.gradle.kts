@@ -10,7 +10,7 @@ android {
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "com.example.depthclock"
+        applicationId = "com.ankur.depthclock"
         minSdk = 26
         targetSdk = 35
         versionCode = 1
