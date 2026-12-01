@@ -1,1 +1,4 @@
-
+<resources>
+    <string name="app_name">Depth Clock</string>
+    <string name="wallpaper_description">A layered photo clock with subtle motion depth.</string>
+</resources>
